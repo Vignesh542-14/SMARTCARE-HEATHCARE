@@ -15,7 +15,7 @@
 	<description>Authentication, user profiles, and role-based access control</description>
 	<properties>
 		<java.version>17</java.version>
-		<jjwt.version>0.12.6</jjwt.version>
+		<jjwt.version>0.13.0</jjwt.version>
 	</properties>
 	<dependencies>
 		<dependency>
