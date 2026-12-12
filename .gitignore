@@ -1,0 +1,61 @@
+# Java / Maven
+target/
+*.class
+.m2repo/
+*.jar
+*.war
+
+# IDE & OS
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# Python / AI Service
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Environment files, certificates, and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+*.pem
+*.crt
+*.key
+secrets/
+.vercel/
+
+# Logs & local DB files & runtime uploads
+*.log
+*.db
+*.sqlite
+*.sqlite3
+*.mv.db
+*.trace.db
+ai-service/data/
+
+# CI / Scan / Build artifacts
+dist-jars/
+artifacts/
+*.sarif
+*.cdx.json
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+logs/
+*.zip
